@@ -31,8 +31,8 @@ let package = Package(
         // `dist/LJMeet.xcframework`, attached to the release tag by build-spm-release.sh.
         .binaryTarget(
             name: "LJMeetBinary",
-            url: "https://github.com/driverZhan/LJMeet/releases/download/1.0.11/LJMeet.xcframework.zip",
-            checksum: "113500650dbff454b1f6167c5e99022553f8ebbdc9db0d41669f2004c7927822"
+            url: "https://github.com/driverZhan/LJMeet/releases/download/1.0.12/LJMeet.xcframework.zip",
+            checksum: "a81ff4194916c7edb9c948281b3a4c1179104ff735c985931d1088810186c334"
         ),
 
         // The exact libwebrtc build the framework was compiled against (Jitsi official M155).
